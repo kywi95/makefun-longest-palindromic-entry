@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty [First to Pass: Longest Palindromic Substring](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-longest-627f8a95).
 
-`main.py` reads `/input/palindrome.in` and writes `/output/palindrome.out`.
+`main.ts` reads `/input/<id>.in` and writes `/output/<id>.out`.
